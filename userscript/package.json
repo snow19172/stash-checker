@@ -1,7 +1,7 @@
 {
   "name": "stash-checker",
   "description": "Add checkmarks on porn websites to scenes/performers that are present in your own Stash instance.",
-  "version": "1.2.4",
+  "version": "1.2.5",
   "license": "MIT",
   "author": {
     "name": "timo95",
@@ -15,7 +15,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/timo95/stash-checker"
+    "url": "https://github.com/snow19172/stash-checker"
   },
   "type": "module",
   "private": true,
