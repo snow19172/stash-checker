@@ -1,6 +1,8 @@
 
 ## [WIP]
 
+- Fix TikTok profile and post checking
+
 ## [1.2.5]
 
 - Add TikTok performer support

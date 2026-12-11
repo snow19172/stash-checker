@@ -584,10 +584,21 @@ export async function runStashChecker() {
         case "tiktok.com":
         case "www.tiktok.com":
         case "m.tiktok.com": {
-            check(Target.Performer, "h2[data-e2e='user-title']", {
+            check(Target.Performer, "h1[data-e2e='user-title']", {
                 observe: true,
                 urlSelector: _ => currentSite().substringBefore("?")
             });
+            check(Target.Scene, "a[href*='/video/']", {
+                observe: true,
+                titleSelector: null
+            });
+            if (/^\/@[^/]+\/video\/\d+\/?$/.test(window.location.pathname)) {
+                check(Target.Scene, "article[data-e2e='recommend-list-item-container']:first-of-type", {
+                    observe: true,
+                    urlSelector: _ => currentSite().substringBefore("?"),
+                    titleSelector: null
+                });
+            }
             check(Target.Performer, "a[href^='/@']:not([href*='/video/'])", {
                 observe: true,
                 urlSelector: e => closestUrl(e)?.substringBefore("?")
