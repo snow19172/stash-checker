@@ -1,6 +1,8 @@
 
 ## [WIP]
 
+## [1.2.6]
+
 - Fix TikTok profile and post checking
 
 ## [1.2.5]
